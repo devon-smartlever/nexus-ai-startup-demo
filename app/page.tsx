@@ -209,9 +209,7 @@ export default function Home() {
           </h1>
 
           <p className="text-xl text-[#f0f0ff]/60 max-w-2xl mx-auto mb-10 leading-relaxed">
-            Nexus AI gives product and engineering teams a unified analytics
-            platform with real-time insights, predictive modeling, and automated
-            workflows — all in one place.
+            Nexus AI gives product and engineering teams real-time insights, predictive modeling, and automated workflows, all without switching tabs. Stop guessing. Start deciding.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
@@ -296,9 +294,7 @@ export default function Home() {
             Platform
           </p>
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Everything you need to
-            <br />
-            understand your product
+            Built for teams that move fast and need answers faster
           </h2>
           <p className="text-[#f0f0ff]/50 text-xl max-w-xl mx-auto">
             One platform. Every insight. Infinite possibilities.
